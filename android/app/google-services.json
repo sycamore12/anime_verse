@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "600996600800",
+    "project_id": "anime-verse-d9757",
+    "storage_bucket": "anime-verse-d9757.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600996600800:android:ddaa6f20782288442c2985",
+        "android_client_info": {
+          "package_name": "com.example.anime_verse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "600996600800-j9aku1plisud9r7oh1eciahics5ts7at.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.anime_verse",
+            "certificate_hash": "2c473cb1155a378dd8858906e93613c90c0a3999"
+          }
+        },
+        {
+          "client_id": "600996600800-phbifl595oa9hla8httjppknffbkn44c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.anime_verse",
+            "certificate_hash": "7d1e843cb6622bb757243a2a208e246533d11625"
+          }
+        },
+        {
+          "client_id": "600996600800-6cb17phse5b1e4j1j4pib8b8alvsgne3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM3d7KGpKe-DkUBpl848tMXPq2WIhgXpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "600996600800-6cb17phse5b1e4j1j4pib8b8alvsgne3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
